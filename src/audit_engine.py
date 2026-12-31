@@ -99,7 +99,9 @@ def run_audit_pipeline(csv_path: str = "data/general_ledger_2026.csv") -> None:
     conn.close()
 
     os.makedirs("output", exist_ok=True)
-    exceptions_df = pd.DataFrame(exceptions)
+    exceptions_df = pd.DataFrame(
+        exceptions, columns=["voucher_id", "rule_violated", "severity", "details"]
+    )
     exceptions_path = os.path.join("output", "audit_exceptions_report.csv")
     tb_path = os.path.join("output", "trial_balance_summary.csv")
 
