@@ -1,0 +1,11 @@
+account_code,account_name,total_debit,total_credit,net_balance
+1010,Cash & Bank,427216.38,828956.31,-401739.93
+1100,Accounts Receivable,414362.14,0.0,414362.14
+2010,Accounts Payable,0.0,829011.73,-829011.73
+4000,Operating Revenue,0.0,841903.02,-841903.02
+5100,Cloud & Software Subscriptions,368404.96,0.0,368404.96
+5200,Office & Administrative Expense,398660.68,0.0,398660.68
+5300,Consulting & Legal Fees,475506.77,0.0,475506.77
+5400,Payroll & Benefits,415395.63,0.0,415395.63
+UNMAPPED,Cash & Bank,0.0,14448.81,-14448.81
+UNMAPPED,Office & Administrative Expense,14448.81,0.0,14448.81

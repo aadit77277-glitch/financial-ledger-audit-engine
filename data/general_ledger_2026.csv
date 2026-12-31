@@ -1,0 +1,505 @@
+voucher_id,posting_timestamp,account_code,account_name,debit,credit,invoice_ref,description,posted_by
+JV-2026-0001,2026-11-05 12:14:00,5400,Payroll & Benefits,2281.79,0.0,INV-28289,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0001,2026-11-05 12:14:00,1010,Cash & Bank,0.0,2281.79,INV-28289,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0002,2026-12-09 10:37:00,5400,Payroll & Benefits,13767.19,0.0,INV-65302,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0002,2026-12-09 10:37:00,1010,Cash & Bank,0.0,13767.19,INV-65302,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0003,2026-10-30 17:38:00,1010,Cash & Bank,1959.94,0.0,INV-13478,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0003,2026-10-30 17:38:00,4000,Operating Revenue,0.0,1959.94,INV-13478,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0004,2026-12-09 15:14:00,5400,Payroll & Benefits,12110.39,0.0,INV-68878,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0004,2026-12-09 15:14:00,1010,Cash & Bank,0.0,12110.39,INV-68878,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0005,2026-10-21 15:21:00,1010,Cash & Bank,14098.23,0.0,INV-46421,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0005,2026-10-21 15:21:00,4000,Operating Revenue,0.0,14098.23,INV-46421,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0006,2026-11-13 10:05:00,1100,Accounts Receivable,17719.14,0.0,INV-59797,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0006,2026-11-13 10:05:00,4000,Operating Revenue,0.0,17719.14,INV-59797,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0007,2026-12-17 13:51:00,5100,Cloud & Software Subscriptions,15716.77,0.0,INV-15695,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0007,2026-12-17 13:51:00,2010,Accounts Payable,0.0,15716.77,INV-15695,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0008,2026-11-18 10:35:00,5300,Consulting & Legal Fees,2528.08,0.0,INV-48427,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0008,2026-11-18 10:35:00,2010,Accounts Payable,0.0,2528.08,INV-48427,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0009,2026-10-09 09:42:00,5300,Consulting & Legal Fees,3759.27,0.0,INV-39871,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0009,2026-10-09 09:42:00,2010,Accounts Payable,0.0,3759.27,INV-39871,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0010,2026-10-13 15:17:00,1010,Cash & Bank,15859.55,0.0,INV-69429,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0010,2026-10-13 15:17:00,4000,Operating Revenue,0.0,15859.55,INV-69429,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0011,2026-10-27 13:44:00,1100,Accounts Receivable,7005.8,0.0,INV-99593,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0011,2026-10-27 13:44:00,4000,Operating Revenue,0.0,7005.8,INV-99593,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0012,2026-12-08 12:10:00,5300,Consulting & Legal Fees,11838.35,0.0,INV-70589,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0012,2026-12-08 12:10:00,2010,Accounts Payable,0.0,11838.35,INV-70589,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0013,2026-12-21 17:14:00,5100,Cloud & Software Subscriptions,18308.8,0.0,INV-99733,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0013,2026-12-21 17:14:00,2010,Accounts Payable,0.0,18308.8,INV-99733,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0014,2026-10-05 14:25:00,1010,Cash & Bank,4430.13,0.0,INV-45093,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0014,2026-10-05 14:25:00,4000,Operating Revenue,0.0,4430.13,INV-45093,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0015,2026-12-14 14:13:00,1100,Accounts Receivable,16914.73,0.0,INV-95909,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0015,2026-12-14 14:13:00,4000,Operating Revenue,0.0,16914.73,INV-95909,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0016,2026-12-22 16:09:00,5200,Office & Administrative Expense,16395.47,0.0,INV-44718,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0016,2026-12-22 16:09:00,1010,Cash & Bank,0.0,16395.47,INV-44718,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0017,2026-12-08 13:47:00,1100,Accounts Receivable,13846.05,0.0,INV-86622,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0017,2026-12-08 13:47:00,4000,Operating Revenue,0.0,13846.05,INV-86622,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0018,2026-10-29 11:32:00,5300,Consulting & Legal Fees,7539.06,0.0,INV-74686,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0018,2026-10-29 11:32:00,2010,Accounts Payable,0.0,7539.06,INV-74686,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0019,2026-10-20 11:50:00,1010,Cash & Bank,15965.13,0.0,INV-99192,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0019,2026-10-20 11:50:00,4000,Operating Revenue,0.0,15965.13,INV-99192,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0020,2026-11-18 16:33:00,5300,Consulting & Legal Fees,1409.38,0.0,INV-42953,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0020,2026-11-18 16:33:00,2010,Accounts Payable,0.0,1409.38,INV-42953,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0021,2026-12-28 17:48:00,5400,Payroll & Benefits,13403.17,0.0,INV-44973,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0021,2026-12-28 17:48:00,1010,Cash & Bank,0.0,13403.17,INV-44973,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0022,2026-10-21 16:00:00,1010,Cash & Bank,5606.38,0.0,INV-44522,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0022,2026-10-21 16:00:00,4000,Operating Revenue,0.0,5606.38,INV-44522,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0023,2026-12-21 13:53:00,5300,Consulting & Legal Fees,16905.46,0.0,INV-93748,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0023,2026-12-21 13:53:00,2010,Accounts Payable,0.0,16905.46,INV-93748,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0024,2026-10-21 17:49:00,1100,Accounts Receivable,7073.93,0.0,INV-79514,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0024,2026-10-21 17:49:00,4000,Operating Revenue,0.0,7073.93,INV-79514,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0025,2026-10-05 10:59:00,5300,Consulting & Legal Fees,6165.85,0.0,INV-57576,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0025,2026-10-05 10:59:00,2010,Accounts Payable,0.0,6165.85,INV-57576,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0026,2026-12-14 10:05:00,1100,Accounts Receivable,1307.13,0.0,INV-73699,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0026,2026-12-14 10:05:00,4000,Operating Revenue,0.0,1307.13,INV-73699,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0027,2026-10-19 16:35:00,5300,Consulting & Legal Fees,14226.48,0.0,INV-31643,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0027,2026-10-19 16:35:00,2010,Accounts Payable,0.0,14226.48,INV-31643,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0028,2026-11-24 12:59:00,5300,Consulting & Legal Fees,16171.9,0.0,INV-80686,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0028,2026-11-24 12:59:00,2010,Accounts Payable,0.0,16171.9,INV-80686,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0029,2026-12-25 14:28:00,5400,Payroll & Benefits,5938.82,0.0,INV-77839,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0029,2026-12-25 14:28:00,1010,Cash & Bank,0.0,5938.82,INV-77839,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0030,2026-10-09 14:01:00,1010,Cash & Bank,4774.28,0.0,INV-87110,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0030,2026-10-09 14:01:00,4000,Operating Revenue,0.0,4774.28,INV-87110,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0031,2026-10-12 09:14:00,5300,Consulting & Legal Fees,4268.97,0.0,INV-18834,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0031,2026-10-12 09:14:00,2010,Accounts Payable,0.0,4268.97,INV-18834,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0032,2026-11-02 13:42:00,5100,Cloud & Software Subscriptions,1543.15,0.0,INV-73624,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0032,2026-11-02 13:42:00,2010,Accounts Payable,0.0,1543.15,INV-73624,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0033,2026-12-14 16:15:00,5300,Consulting & Legal Fees,2664.69,0.0,INV-71993,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0033,2026-12-14 16:15:00,2010,Accounts Payable,0.0,2664.69,INV-71993,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0034,2026-12-24 15:22:00,1100,Accounts Receivable,1971.45,0.0,INV-65519,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0034,2026-12-24 15:22:00,4000,Operating Revenue,0.0,1971.45,INV-65519,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0035,2026-10-07 10:03:00,5200,Office & Administrative Expense,16015.02,0.0,INV-62772,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0035,2026-10-07 10:03:00,1010,Cash & Bank,0.0,16015.02,INV-62772,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0036,2026-10-26 17:28:00,1010,Cash & Bank,4787.98,0.0,INV-28373,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0036,2026-10-26 17:28:00,4000,Operating Revenue,0.0,4787.98,INV-28373,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0037,2026-11-02 10:28:00,1100,Accounts Receivable,5333.45,0.0,INV-82132,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0037,2026-11-02 10:28:00,4000,Operating Revenue,0.0,5333.45,INV-82132,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0038,2026-12-09 09:05:00,1010,Cash & Bank,12151.64,0.0,INV-40982,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0038,2026-12-09 09:05:00,4000,Operating Revenue,0.0,12151.64,INV-40982,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0039,2026-10-28 15:57:00,5200,Office & Administrative Expense,9112.95,0.0,INV-17685,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0039,2026-10-28 15:57:00,1010,Cash & Bank,0.0,9112.95,INV-17685,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0040,2026-11-19 13:59:00,5200,Office & Administrative Expense,289.34,0.0,INV-69638,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0040,2026-11-19 13:59:00,1010,Cash & Bank,0.0,289.34,INV-69638,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0041,2026-12-11 16:09:00,5200,Office & Administrative Expense,12962.79,0.0,INV-34890,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0041,2026-12-11 16:09:00,1010,Cash & Bank,0.0,12962.79,INV-34890,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0042,2026-12-14 17:03:00,1100,Accounts Receivable,17928.95,0.0,INV-51104,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0042,2026-12-14 17:03:00,4000,Operating Revenue,0.0,18378.95,INV-51104,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0043,2026-12-04 17:10:00,1010,Cash & Bank,10911.24,0.0,INV-17455,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0043,2026-12-04 17:10:00,4000,Operating Revenue,0.0,10911.24,INV-17455,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0044,2026-10-09 12:25:00,1100,Accounts Receivable,1500.51,0.0,INV-25713,B2B Invoice Issued - Debit,AP_CLERK_01
+JV-2026-0044,2026-10-09 12:25:00,4000,Operating Revenue,0.0,1500.51,INV-25713,B2B Invoice Issued - Credit,AP_CLERK_01
+JV-2026-0045,2026-12-21 10:26:00,5300,Consulting & Legal Fees,11099.97,0.0,INV-96163,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0045,2026-12-21 10:26:00,2010,Accounts Payable,0.0,11099.97,INV-96163,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0046,2026-11-10 12:16:00,5100,Cloud & Software Subscriptions,3977.73,0.0,INV-61876,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0046,2026-11-10 12:16:00,2010,Accounts Payable,0.0,3977.73,INV-61876,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0047,2026-11-30 14:59:00,5400,Payroll & Benefits,12030.39,0.0,INV-19508,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0047,2026-11-30 14:59:00,1010,Cash & Bank,0.0,12030.39,INV-19508,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0048,2026-12-14 10:04:00,5200,Office & Administrative Expense,11586.16,0.0,INV-80468,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0048,2026-12-14 10:04:00,1010,Cash & Bank,0.0,11586.16,INV-80468,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0049,2026-11-16 10:56:00,5300,Consulting & Legal Fees,5089.91,0.0,INV-42018,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0049,2026-11-16 10:56:00,2010,Accounts Payable,0.0,5089.91,INV-42018,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0050,2026-12-09 13:39:00,5100,Cloud & Software Subscriptions,3128.88,0.0,INV-95717,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0050,2026-12-09 13:39:00,2010,Accounts Payable,0.0,3128.88,INV-95717,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0051,2026-11-09 10:56:00,5400,Payroll & Benefits,15162.15,0.0,INV-27601,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0051,2026-11-09 10:56:00,1010,Cash & Bank,0.0,15162.15,INV-27601,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0052,2026-12-10 11:17:00,1010,Cash & Bank,16487.26,0.0,INV-46930,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0052,2026-12-10 11:17:00,4000,Operating Revenue,0.0,16487.26,INV-46930,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0053,2026-12-28 13:32:00,5400,Payroll & Benefits,6507.57,0.0,INV-74032,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0053,2026-12-28 13:32:00,1010,Cash & Bank,0.0,6507.57,INV-74032,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0054,2026-11-24 13:02:00,1010,Cash & Bank,1934.45,0.0,INV-10464,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0054,2026-11-24 13:02:00,4000,Operating Revenue,0.0,1934.45,INV-10464,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0055,2026-11-03 11:47:00,1100,Accounts Receivable,11877.32,0.0,INV-67912,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0055,2026-11-03 11:47:00,4000,Operating Revenue,0.0,11877.32,INV-67912,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0056,2026-10-12 11:34:00,5300,Consulting & Legal Fees,426.47,0.0,INV-14722,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0056,2026-10-12 11:34:00,2010,Accounts Payable,0.0,426.47,INV-14722,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0057,2026-11-25 11:02:00,5300,Consulting & Legal Fees,10333.58,0.0,INV-50404,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0057,2026-11-25 11:02:00,2010,Accounts Payable,0.0,10333.58,INV-50404,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0058,2026-10-27 12:42:00,1010,Cash & Bank,16655.37,0.0,INV-23473,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0058,2026-10-27 12:42:00,4000,Operating Revenue,0.0,16655.37,INV-23473,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0059,2026-11-23 11:59:00,5300,Consulting & Legal Fees,16385.46,0.0,INV-41029,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0059,2026-11-23 11:59:00,2010,Accounts Payable,0.0,16385.46,INV-41029,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0060,2026-10-05 11:47:00,1100,Accounts Receivable,16335.85,0.0,INV-53540,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0060,2026-10-05 11:47:00,4000,Operating Revenue,0.0,16335.85,INV-53540,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0061,2026-11-02 13:10:00,5400,Payroll & Benefits,16019.17,0.0,INV-24168,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0061,2026-11-02 13:10:00,1010,Cash & Bank,0.0,16019.17,INV-24168,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0062,2026-10-29 12:52:00,1010,Cash & Bank,15919.33,0.0,INV-70332,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0062,2026-10-29 12:52:00,4000,Operating Revenue,0.0,15919.33,INV-70332,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0063,2026-10-30 12:01:00,5100,Cloud & Software Subscriptions,15224.79,0.0,INV-96511,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0063,2026-10-30 12:01:00,2010,Accounts Payable,0.0,15224.79,INV-96511,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0064,2026-10-09 13:22:00,5200,Office & Administrative Expense,6240.78,0.0,INV-94080,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0064,2026-10-09 13:22:00,1010,Cash & Bank,0.0,6240.78,INV-94080,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0065,2026-12-08 14:01:00,5400,Payroll & Benefits,18155.98,0.0,INV-25118,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0065,2026-12-08 14:01:00,1010,Cash & Bank,0.0,18155.98,INV-25118,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0066,2026-11-03 09:06:00,1100,Accounts Receivable,10845.76,0.0,INV-88193,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0066,2026-11-03 09:06:00,4000,Operating Revenue,0.0,10845.76,INV-88193,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0067,2026-11-10 15:38:00,5100,Cloud & Software Subscriptions,13545.95,0.0,INV-77033,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0067,2026-11-10 15:38:00,2010,Accounts Payable,0.0,13545.95,INV-77033,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0068,2026-10-26 13:02:00,5200,Office & Administrative Expense,16665.96,0.0,INV-67154,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0068,2026-10-26 13:02:00,1010,Cash & Bank,0.0,16665.96,INV-67154,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0069,2026-12-08 12:23:00,5300,Consulting & Legal Fees,17141.75,0.0,INV-66531,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0069,2026-12-08 12:23:00,2010,Accounts Payable,0.0,17141.75,INV-66531,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0070,2026-12-21 14:42:00,5400,Payroll & Benefits,17054.07,0.0,INV-26334,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0070,2026-12-21 14:42:00,1010,Cash & Bank,0.0,17054.07,INV-26334,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0071,2026-11-23 14:25:00,5300,Consulting & Legal Fees,5894.45,0.0,INV-48752,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0071,2026-11-23 14:25:00,2010,Accounts Payable,0.0,5894.45,INV-48752,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0072,2026-11-18 11:39:00,1100,Accounts Receivable,7923.15,0.0,INV-84593,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0072,2026-11-18 11:39:00,4000,Operating Revenue,0.0,7923.15,INV-84593,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0073,2026-10-01 13:18:00,5200,Office & Administrative Expense,10249.85,0.0,INV-37549,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0073,2026-10-01 13:18:00,1010,Cash & Bank,0.0,10249.85,INV-37549,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0074,2026-11-11 16:28:00,5300,Consulting & Legal Fees,11321.57,0.0,INV-67954,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0074,2026-11-11 16:28:00,2010,Accounts Payable,0.0,11321.57,INV-67954,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0075,2026-10-22 10:18:00,5300,Consulting & Legal Fees,8885.65,0.0,INV-77561,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0075,2026-10-22 10:18:00,2010,Accounts Payable,0.0,8885.65,INV-77561,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0076,2026-11-02 13:14:00,1010,Cash & Bank,15186.23,0.0,INV-36100,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0076,2026-11-02 13:14:00,4000,Operating Revenue,0.0,15186.23,INV-36100,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0077,2026-11-30 10:29:00,1010,Cash & Bank,1093.4,0.0,INV-64321,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0077,2026-11-30 10:29:00,4000,Operating Revenue,0.0,1093.4,INV-64321,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0078,2026-12-03 15:15:00,5400,Payroll & Benefits,12958.47,0.0,INV-29342,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0078,2026-12-03 15:15:00,1010,Cash & Bank,0.0,12958.47,INV-29342,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0079,2026-10-29 11:51:00,1010,Cash & Bank,14456.17,0.0,INV-77889,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0079,2026-10-29 11:51:00,4000,Operating Revenue,0.0,14456.17,INV-77889,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0080,2026-10-16 16:08:00,1010,Cash & Bank,10422.66,0.0,INV-70901,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0080,2026-10-16 16:08:00,4000,Operating Revenue,0.0,10422.66,INV-70901,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0081,2026-12-04 15:53:00,5200,Office & Administrative Expense,11430.9,0.0,INV-81810,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0081,2026-12-04 15:53:00,1010,Cash & Bank,0.0,11430.9,INV-81810,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0082,2026-11-30 16:16:00,1100,Accounts Receivable,13821.71,0.0,INV-42406,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0082,2026-11-30 16:16:00,4000,Operating Revenue,0.0,13821.71,INV-42406,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0083,2026-11-02 13:28:00,5300,Consulting & Legal Fees,9093.9,0.0,INV-20155,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0083,2026-11-02 13:28:00,2010,Accounts Payable,0.0,9093.9,INV-20155,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0084,2026-11-10 17:05:00,1100,Accounts Receivable,5208.8,0.0,INV-28136,B2B Invoice Issued - Debit,AP_CLERK_01
+JV-2026-0084,2026-11-10 17:05:00,4000,Operating Revenue,0.0,5208.8,INV-28136,B2B Invoice Issued - Credit,AP_CLERK_01
+JV-2026-0085,2026-10-20 12:04:00,1100,Accounts Receivable,7240.39,0.0,INV-64377,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0085,2026-10-20 12:04:00,4000,Operating Revenue,0.0,7240.39,INV-64377,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0086,2026-11-23 09:13:00,5100,Cloud & Software Subscriptions,10152.65,0.0,INV-65069,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0086,2026-11-23 09:13:00,2010,Accounts Payable,0.0,10152.65,INV-65069,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0087,2026-10-05 15:30:00,5300,Consulting & Legal Fees,17515.63,0.0,INV-10772,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0087,2026-10-05 15:30:00,2010,Accounts Payable,0.0,17515.63,INV-10772,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0088,2026-11-23 17:47:00,5100,Cloud & Software Subscriptions,14000.92,0.0,INV-81582,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0088,2026-11-23 17:47:00,2010,Accounts Payable,0.0,14000.92,INV-81582,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0089,2026-11-25 16:01:00,5200,Office & Administrative Expense,4254.44,0.0,INV-60968,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0089,2026-11-25 16:01:00,1010,Cash & Bank,0.0,4254.44,INV-60968,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0090,2026-11-23 11:53:00,5400,Payroll & Benefits,12644.34,0.0,INV-71261,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0090,2026-11-23 11:53:00,1010,Cash & Bank,0.0,12644.34,INV-71261,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0091,2026-11-20 09:05:00,5300,Consulting & Legal Fees,9997.76,0.0,INV-94246,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0091,2026-11-20 09:05:00,2010,Accounts Payable,0.0,9997.76,INV-94246,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0092,2026-10-26 09:16:00,1100,Accounts Receivable,16070.04,0.0,INV-59689,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0092,2026-10-26 09:16:00,4000,Operating Revenue,0.0,16070.04,INV-59689,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0093,2026-11-13 15:17:00,1100,Accounts Receivable,8548.26,0.0,INV-65255,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0093,2026-11-13 15:17:00,4000,Operating Revenue,0.0,8548.26,INV-65255,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0094,2026-12-09 09:22:00,1010,Cash & Bank,8833.1,0.0,INV-39389,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0094,2026-12-09 09:22:00,4000,Operating Revenue,0.0,8833.1,INV-39389,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0095,2026-10-05 12:12:00,5400,Payroll & Benefits,984.71,0.0,INV-12671,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0095,2026-10-05 12:12:00,1010,Cash & Bank,0.0,984.71,INV-12671,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0096,2026-12-25 10:36:00,1100,Accounts Receivable,2553.53,0.0,INV-38569,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0096,2026-12-25 10:36:00,4000,Operating Revenue,0.0,2553.53,INV-38569,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0097,2026-11-17 11:38:00,5400,Payroll & Benefits,4926.45,0.0,INV-89593,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0097,2026-11-17 11:38:00,1010,Cash & Bank,0.0,4926.45,INV-89593,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0098,2026-10-14 09:59:00,1100,Accounts Receivable,17856.15,0.0,INV-50888,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0098,2026-10-14 09:59:00,4000,Operating Revenue,0.0,17856.15,INV-50888,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0099,2026-10-26 10:37:00,5200,Office & Administrative Expense,17431.84,0.0,INV-92213,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0099,2026-10-26 10:37:00,1010,Cash & Bank,0.0,17431.84,INV-92213,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0100,2026-11-09 10:50:00,1010,Cash & Bank,12973.77,0.0,INV-84177,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0100,2026-11-09 10:50:00,4000,Operating Revenue,0.0,12973.77,INV-84177,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0101,2026-12-24 14:04:00,5100,Cloud & Software Subscriptions,9972.6,0.0,INV-76317,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0101,2026-12-24 14:04:00,2010,Accounts Payable,0.0,9972.6,INV-76317,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0102,2026-12-02 10:27:00,1010,Cash & Bank,15754.76,0.0,INV-57472,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0102,2026-12-02 10:27:00,4000,Operating Revenue,0.0,15754.76,INV-57472,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0103,2026-10-23 17:41:00,5400,Payroll & Benefits,3042.09,0.0,INV-45400,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0103,2026-10-23 17:41:00,1010,Cash & Bank,0.0,3042.09,INV-45400,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0104,2026-12-15 13:20:00,5200,Office & Administrative Expense,8199.23,0.0,INV-42177,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0104,2026-12-15 13:20:00,1010,Cash & Bank,0.0,8199.23,INV-42177,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0105,2026-11-02 16:36:00,5100,Cloud & Software Subscriptions,16339.77,0.0,INV-89997,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0105,2026-11-02 16:36:00,2010,Accounts Payable,0.0,16339.77,INV-89997,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0106,2026-11-11 11:31:00,5100,Cloud & Software Subscriptions,773.77,0.0,INV-37802,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0106,2026-11-11 11:31:00,2010,Accounts Payable,0.0,773.77,INV-37802,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0107,2026-12-16 13:35:00,5100,Cloud & Software Subscriptions,6461.18,0.0,INV-11330,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0107,2026-12-16 13:35:00,2010,Accounts Payable,0.0,6461.18,INV-11330,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0108,2026-11-23 16:35:00,1010,Cash & Bank,4654.75,0.0,INV-41499,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0108,2026-11-23 16:35:00,4000,Operating Revenue,0.0,4654.75,INV-41499,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0109,2026-11-27 09:05:00,5400,Payroll & Benefits,13241.12,0.0,INV-48566,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0109,2026-11-27 09:05:00,1010,Cash & Bank,0.0,13241.12,INV-48566,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0110,2026-11-09 14:30:00,5200,Office & Administrative Expense,12875.12,0.0,INV-82544,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0110,2026-11-09 14:30:00,1010,Cash & Bank,0.0,12875.12,INV-82544,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0111,2026-12-10 14:22:00,5200,Office & Administrative Expense,18438.52,0.0,INV-69473,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0111,2026-12-10 14:22:00,1010,Cash & Bank,0.0,18438.52,INV-69473,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0112,2026-10-16 12:20:00,5100,Cloud & Software Subscriptions,4838.12,0.0,INV-25670,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0112,2026-10-16 12:20:00,2010,Accounts Payable,0.0,4838.12,INV-25670,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0113,2026-12-01 13:46:00,1100,Accounts Receivable,4199.02,0.0,INV-87278,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0113,2026-12-01 13:46:00,4000,Operating Revenue,0.0,4199.02,INV-87278,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0114,2026-11-09 12:23:00,1010,Cash & Bank,15445.47,0.0,INV-33519,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0114,2026-11-09 12:23:00,4000,Operating Revenue,0.0,15445.47,INV-33519,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0115,2026-10-19 13:02:00,1010,Cash & Bank,13171.34,0.0,INV-17146,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0115,2026-10-19 13:02:00,4000,Operating Revenue,0.0,13171.34,INV-17146,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0116,2026-12-21 16:06:00,5400,Payroll & Benefits,17479.64,0.0,INV-11607,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0116,2026-12-21 16:06:00,1010,Cash & Bank,0.0,17479.64,INV-11607,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0117,2026-11-13 11:03:00,5200,Office & Administrative Expense,8986.53,0.0,INV-43092,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0117,2026-11-13 11:03:00,1010,Cash & Bank,0.0,8986.53,INV-43092,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0118,2026-11-23 16:04:00,1010,Cash & Bank,15253.61,0.0,INV-85631,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0118,2026-11-23 16:04:00,4000,Operating Revenue,0.0,15128.11,INV-85631,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0119,2026-12-14 13:05:00,1100,Accounts Receivable,2972.86,0.0,INV-42530,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0119,2026-12-14 13:05:00,4000,Operating Revenue,0.0,2972.86,INV-42530,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0120,2026-12-17 12:49:00,5300,Consulting & Legal Fees,14201.09,0.0,INV-78494,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0120,2026-12-17 12:49:00,2010,Accounts Payable,0.0,14201.09,INV-78494,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0121,2026-11-09 15:19:00,5200,Office & Administrative Expense,16830.2,0.0,INV-84531,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0121,2026-11-09 15:19:00,1010,Cash & Bank,0.0,16830.2,INV-84531,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0122,2026-10-13 12:40:00,5300,Consulting & Legal Fees,17771.99,0.0,INV-37659,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0122,2026-10-13 12:40:00,2010,Accounts Payable,0.0,17771.99,INV-37659,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0123,2026-11-02 11:35:00,5400,Payroll & Benefits,1731.67,0.0,INV-19838,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0123,2026-11-02 11:35:00,1010,Cash & Bank,0.0,1731.67,INV-19838,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0124,2026-12-28 16:18:00,1010,Cash & Bank,7705.45,0.0,INV-14278,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0124,2026-12-28 16:18:00,4000,Operating Revenue,0.0,7705.45,INV-14278,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0125,2026-12-29 16:04:00,5100,Cloud & Software Subscriptions,13151.94,0.0,INV-40595,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0125,2026-12-29 16:04:00,2010,Accounts Payable,0.0,13151.94,INV-40595,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0126,2026-10-26 15:07:00,5400,Payroll & Benefits,11013.66,0.0,INV-81376,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0126,2026-10-26 15:07:00,1010,Cash & Bank,0.0,11013.66,INV-81376,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0127,2026-11-04 11:04:00,5400,Payroll & Benefits,2969.06,0.0,INV-17816,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0127,2026-11-04 11:04:00,1010,Cash & Bank,0.0,2969.06,INV-17816,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0128,2026-12-14 13:28:00,5100,Cloud & Software Subscriptions,11109.55,0.0,INV-26299,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0128,2026-12-14 13:28:00,2010,Accounts Payable,0.0,11109.55,INV-26299,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0129,2026-11-23 13:32:00,5400,Payroll & Benefits,5799.66,0.0,INV-80776,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0129,2026-11-23 13:32:00,1010,Cash & Bank,0.0,5799.66,INV-80776,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0130,2026-10-06 15:47:00,5200,Office & Administrative Expense,1718.06,0.0,INV-52247,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0130,2026-10-06 15:47:00,1010,Cash & Bank,0.0,1718.06,INV-52247,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0131,2026-12-28 09:48:00,1010,Cash & Bank,1916.72,0.0,INV-98117,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0131,2026-12-28 09:48:00,4000,Operating Revenue,0.0,1916.72,INV-98117,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0132,2026-10-23 16:33:00,5300,Consulting & Legal Fees,984.23,0.0,INV-95394,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0132,2026-10-23 16:33:00,2010,Accounts Payable,0.0,984.23,INV-95394,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0133,2026-12-14 15:40:00,5100,Cloud & Software Subscriptions,3562.18,0.0,INV-74451,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0133,2026-12-14 15:40:00,2010,Accounts Payable,0.0,3562.18,INV-74451,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0134,2026-11-12 14:42:00,5200,Office & Administrative Expense,6600.29,0.0,INV-23710,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0134,2026-11-12 14:42:00,1010,Cash & Bank,0.0,6600.29,INV-23710,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0135,2026-12-03 13:42:00,5100,Cloud & Software Subscriptions,7762.52,0.0,INV-62488,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0135,2026-12-03 13:42:00,2010,Accounts Payable,0.0,7762.52,INV-62488,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0136,2026-11-02 14:07:00,5200,Office & Administrative Expense,1857.09,0.0,INV-62976,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0136,2026-11-02 14:07:00,1010,Cash & Bank,0.0,1857.09,INV-62976,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0137,2026-11-30 15:03:00,5400,Payroll & Benefits,16115.96,0.0,INV-34586,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0137,2026-11-30 15:03:00,1010,Cash & Bank,0.0,16115.96,INV-34586,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0138,2026-12-21 16:48:00,5300,Consulting & Legal Fees,14055.09,0.0,INV-16764,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0138,2026-12-21 16:48:00,2010,Accounts Payable,0.0,14055.09,INV-16764,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0139,2026-11-06 16:56:00,5100,Cloud & Software Subscriptions,10273.26,0.0,INV-73532,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0139,2026-11-06 16:56:00,2010,Accounts Payable,0.0,10273.26,INV-73532,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0140,2026-12-17 12:45:00,1010,Cash & Bank,18009.93,0.0,INV-30758,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0140,2026-12-17 12:45:00,4000,Operating Revenue,0.0,18009.93,INV-30758,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0141,2026-11-23 10:14:00,5300,Consulting & Legal Fees,499.56,0.0,INV-24871,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0141,2026-11-23 10:14:00,2010,Accounts Payable,0.0,499.56,INV-24871,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0142,2026-10-20 16:59:00,1010,Cash & Bank,12070.7,0.0,INV-48254,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0142,2026-10-20 16:59:00,4000,Operating Revenue,0.0,12070.7,INV-48254,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0143,2026-11-30 12:29:00,5200,Office & Administrative Expense,15483.71,0.0,INV-82255,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0143,2026-11-30 12:29:00,1010,Cash & Bank,0.0,15483.71,INV-82255,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0144,2026-12-16 17:47:00,5200,Office & Administrative Expense,3728.64,0.0,INV-27892,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0144,2026-12-16 17:47:00,1010,Cash & Bank,0.0,3728.64,INV-27892,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0145,2026-11-23 14:59:00,5100,Cloud & Software Subscriptions,14351.32,0.0,INV-76550,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0145,2026-11-23 14:59:00,2010,Accounts Payable,0.0,14351.32,INV-76550,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0146,2026-11-09 16:55:00,1010,Cash & Bank,5411.81,0.0,INV-29476,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0146,2026-11-09 16:55:00,4000,Operating Revenue,0.0,5411.81,INV-29476,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0147,2026-11-12 17:48:00,5300,Consulting & Legal Fees,9089.23,0.0,INV-81228,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0147,2026-11-12 17:48:00,2010,Accounts Payable,0.0,9089.23,INV-81228,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0148,2026-10-26 12:36:00,5200,Office & Administrative Expense,17274.55,0.0,INV-60196,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0148,2026-10-26 12:36:00,1010,Cash & Bank,0.0,17274.55,INV-60196,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0149,2026-11-30 15:24:00,5200,Office & Administrative Expense,1046.56,0.0,INV-96991,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0149,2026-11-30 15:24:00,1010,Cash & Bank,0.0,1046.56,INV-96991,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0150,2026-10-19 17:37:00,5200,Office & Administrative Expense,17858.05,0.0,INV-53515,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0150,2026-10-19 17:37:00,1010,Cash & Bank,0.0,17858.05,INV-53515,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0151,2026-11-30 09:46:00,5200,Office & Administrative Expense,2069.74,0.0,INV-28894,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0151,2026-11-30 09:46:00,1010,Cash & Bank,0.0,2069.74,INV-28894,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0152,2026-10-12 16:50:00,5400,Payroll & Benefits,17951.71,0.0,INV-44737,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0152,2026-10-12 16:50:00,1010,Cash & Bank,0.0,17951.71,INV-44737,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0153,2026-12-23 10:54:00,5300,Consulting & Legal Fees,12891.86,0.0,INV-53065,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0153,2026-12-23 10:54:00,2010,Accounts Payable,0.0,12891.86,INV-53065,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0154,2026-12-02 17:02:00,5100,Cloud & Software Subscriptions,11689.09,0.0,INV-90931,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0154,2026-12-02 17:02:00,2010,Accounts Payable,0.0,11689.09,INV-90931,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0155,2026-11-06 12:47:00,1100,Accounts Receivable,11768.69,0.0,INV-21846,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0155,2026-11-06 12:47:00,4000,Operating Revenue,0.0,11768.69,INV-21846,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0156,2026-10-13 16:10:00,1010,Cash & Bank,14126.75,0.0,INV-49251,Client Retainer Receipt - Debit,SYS_AUTO
+JV-2026-0156,2026-10-13 16:10:00,4000,Operating Revenue,0.0,14126.75,INV-49251,Client Retainer Receipt - Credit,SYS_AUTO
+JV-2026-0157,2026-10-08 13:22:00,1010,Cash & Bank,6169.84,0.0,INV-59131,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0157,2026-10-08 13:22:00,4000,Operating Revenue,0.0,6169.84,INV-59131,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0158,2026-11-23 11:10:00,1100,Accounts Receivable,4706.6,0.0,INV-32946,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0158,2026-11-23 11:10:00,4000,Operating Revenue,0.0,4706.6,INV-32946,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0159,2026-12-21 12:31:00,5300,Consulting & Legal Fees,16142.82,0.0,INV-86435,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0159,2026-12-21 12:31:00,2010,Accounts Payable,0.0,16142.82,INV-86435,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0160,2026-11-02 16:16:00,1100,Accounts Receivable,8665.99,0.0,INV-97404,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0160,2026-11-02 16:16:00,4000,Operating Revenue,0.0,8665.99,INV-97404,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0161,2026-12-28 17:10:00,5200,Office & Administrative Expense,16697.07,0.0,INV-19681,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0161,2026-12-28 17:10:00,1010,Cash & Bank,0.0,16697.07,INV-19681,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0162,2026-11-09 15:44:00,5100,Cloud & Software Subscriptions,18274.64,0.0,INV-42780,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0162,2026-11-09 15:44:00,2010,Accounts Payable,0.0,18274.64,INV-42780,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0163,2026-11-19 16:06:00,5100,Cloud & Software Subscriptions,3885.71,0.0,INV-41091,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0163,2026-11-19 16:06:00,2010,Accounts Payable,0.0,3885.71,INV-41091,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0164,2026-11-09 13:01:00,5300,Consulting & Legal Fees,6801.0,0.0,INV-96275,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0164,2026-11-09 13:01:00,2010,Accounts Payable,0.0,6801.0,INV-96275,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0165,2026-12-28 09:58:00,5100,Cloud & Software Subscriptions,397.79,0.0,INV-89482,Monthly Infrastructure Billing - Debit,CONTROLLER_01
+JV-2026-0165,2026-12-28 09:58:00,2010,Accounts Payable,0.0,397.79,INV-89482,Monthly Infrastructure Billing - Credit,CONTROLLER_01
+JV-2026-0166,2026-10-30 14:14:00,5100,Cloud & Software Subscriptions,14407.27,0.0,INV-93442,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0166,2026-10-30 14:14:00,2010,Accounts Payable,0.0,14407.27,INV-93442,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0167,2026-12-24 11:40:00,5300,Consulting & Legal Fees,4823.94,0.0,INV-22735,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0167,2026-12-24 11:40:00,2010,Accounts Payable,0.0,4823.94,INV-22735,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0168,2026-10-05 14:46:00,5100,Cloud & Software Subscriptions,14642.14,0.0,INV-27224,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0168,2026-10-05 14:46:00,2010,Accounts Payable,0.0,14642.14,INV-27224,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0169,2026-11-23 11:12:00,5100,Cloud & Software Subscriptions,6212.62,0.0,INV-27322,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0169,2026-11-23 11:12:00,2010,Accounts Payable,0.0,6212.62,INV-27322,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0170,2026-11-04 11:16:00,5300,Consulting & Legal Fees,9407.75,0.0,INV-73156,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0170,2026-11-04 11:16:00,2010,Accounts Payable,0.0,9407.75,INV-73156,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0171,2026-10-15 16:04:00,5400,Payroll & Benefits,16134.74,0.0,INV-28449,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0171,2026-10-15 16:04:00,1010,Cash & Bank,0.0,16134.74,INV-28449,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0172,2026-11-20 17:23:00,5400,Payroll & Benefits,13466.95,0.0,INV-21836,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0172,2026-11-20 17:23:00,1010,Cash & Bank,0.0,13466.95,INV-21836,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0173,2026-10-16 16:23:00,1010,Cash & Bank,5076.37,0.0,INV-98188,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0173,2026-10-16 16:23:00,4000,Operating Revenue,0.0,5076.37,INV-98188,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0174,2026-12-21 14:06:00,5300,Consulting & Legal Fees,7203.72,0.0,INV-98452,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0174,2026-12-21 14:06:00,2010,Accounts Payable,0.0,7203.72,INV-98452,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0175,2026-12-11 14:58:00,5200,Office & Administrative Expense,706.7,0.0,INV-89964,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0175,2026-12-11 14:58:00,1010,Cash & Bank,0.0,706.7,INV-89964,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0176,2026-11-30 13:41:00,5400,Payroll & Benefits,1403.71,0.0,INV-63516,Bi-Weekly Payroll Disbursement - Debit,SYS_AUTO
+JV-2026-0176,2026-11-30 13:41:00,1010,Cash & Bank,0.0,1403.71,INV-63516,Bi-Weekly Payroll Disbursement - Credit,SYS_AUTO
+JV-2026-0177,2026-10-05 13:31:00,1100,Accounts Receivable,1077.58,0.0,INV-25220,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0177,2026-10-05 13:31:00,4000,Operating Revenue,0.0,1077.58,INV-25220,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0178,2026-10-19 15:29:00,1100,Accounts Receivable,16442.48,0.0,INV-58629,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0178,2026-10-19 15:29:00,4000,Operating Revenue,0.0,16442.48,INV-58629,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0179,2026-10-20 15:41:00,5300,Consulting & Legal Fees,13796.41,0.0,INV-22978,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0179,2026-10-20 15:41:00,2010,Accounts Payable,0.0,13796.41,INV-22978,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0180,2026-11-05 09:44:00,5300,Consulting & Legal Fees,7698.11,0.0,INV-58566,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0180,2026-11-05 09:44:00,2010,Accounts Payable,0.0,7698.11,INV-58566,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0181,2026-11-02 14:06:00,5200,Office & Administrative Expense,8365.7,0.0,INV-99873,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0181,2026-11-02 14:06:00,1010,Cash & Bank,0.0,8365.7,INV-99873,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0182,2026-12-22 14:03:00,5300,Consulting & Legal Fees,16705.96,0.0,INV-62184,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0182,2026-12-22 14:03:00,2010,Accounts Payable,0.0,16705.96,INV-62184,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0183,2026-11-30 10:42:00,1100,Accounts Receivable,17919.78,0.0,INV-37801,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0183,2026-11-30 10:42:00,4000,Operating Revenue,0.0,17919.78,INV-37801,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0184,2026-11-02 11:50:00,1010,Cash & Bank,14609.0,0.0,INV-84000,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0184,2026-11-02 11:50:00,4000,Operating Revenue,0.0,14609.0,INV-84000,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0185,2026-12-10 12:37:00,1010,Cash & Bank,15394.18,0.0,INV-38305,Client Retainer Receipt - Debit,AP_CLERK_01
+JV-2026-0185,2026-12-10 12:37:00,4000,Operating Revenue,0.0,15394.18,INV-38305,Client Retainer Receipt - Credit,AP_CLERK_01
+JV-2026-0186,2026-12-16 09:17:00,5100,Cloud & Software Subscriptions,14382.23,0.0,INV-28964,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0186,2026-12-16 09:17:00,2010,Accounts Payable,0.0,14382.23,INV-28964,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0187,2026-10-23 10:42:00,5300,Consulting & Legal Fees,4824.44,0.0,INV-13379,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0187,2026-10-23 10:42:00,2010,Accounts Payable,0.0,4824.44,INV-13379,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0188,2026-11-02 14:01:00,1010,Cash & Bank,6787.92,0.0,INV-32838,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0188,2026-11-02 14:01:00,4000,Operating Revenue,0.0,6787.92,INV-32838,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0189,2026-11-23 17:07:00,1010,Cash & Bank,2563.34,0.0,INV-18330,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0189,2026-11-23 17:07:00,4000,Operating Revenue,0.0,2563.34,INV-18330,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0190,2026-12-07 10:28:00,,Office & Administrative Expense,14448.81,0.0,INV-76039,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0190,2026-12-07 10:28:00,,Cash & Bank,0.0,14448.81,INV-76039,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0191,2026-12-24 17:19:00,5300,Consulting & Legal Fees,1041.41,0.0,INV-70036,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0191,2026-12-24 17:19:00,2010,Accounts Payable,0.0,1041.41,INV-70036,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0192,2026-11-23 15:43:00,1010,Cash & Bank,18474.21,0.0,INV-24150,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0192,2026-11-23 15:43:00,4000,Operating Revenue,0.0,18474.21,INV-24150,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0193,2026-10-12 10:20:00,5400,Payroll & Benefits,16852.04,0.0,INV-89730,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0193,2026-10-12 10:20:00,1010,Cash & Bank,0.0,16852.04,INV-89730,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0194,2026-12-21 17:45:00,1010,Cash & Bank,2553.0,0.0,INV-52622,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0194,2026-12-21 17:45:00,4000,Operating Revenue,0.0,2553.0,INV-52622,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0195,2026-11-30 17:38:00,5300,Consulting & Legal Fees,9932.66,0.0,INV-66387,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0195,2026-11-30 17:38:00,2010,Accounts Payable,0.0,9932.66,INV-66387,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0196,2026-12-23 17:46:00,5400,Payroll & Benefits,2338.06,0.0,INV-38183,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0196,2026-12-23 17:46:00,1010,Cash & Bank,0.0,2338.06,INV-38183,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0197,2026-11-23 14:52:00,5200,Office & Administrative Expense,16457.66,0.0,INV-69441,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0197,2026-11-23 14:52:00,1010,Cash & Bank,0.0,16457.66,INV-69441,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0198,2026-11-10 15:20:00,5200,Office & Administrative Expense,13565.43,0.0,INV-97177,Office Supplies & Utilities - Debit,AR_CLERK_02
+JV-2026-0198,2026-11-10 15:20:00,1010,Cash & Bank,0.0,13565.43,INV-97177,Office Supplies & Utilities - Credit,AR_CLERK_02
+JV-2026-0199,2026-12-28 16:04:00,5100,Cloud & Software Subscriptions,17653.06,0.0,INV-21957,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0199,2026-12-28 16:04:00,2010,Accounts Payable,0.0,17653.06,INV-21957,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0200,2026-11-17 11:35:00,1010,Cash & Bank,8131.75,0.0,INV-17861,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0200,2026-11-17 11:35:00,4000,Operating Revenue,0.0,8131.75,INV-17861,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0201,2026-11-16 15:55:00,5400,Payroll & Benefits,2480.72,0.0,INV-16743,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0201,2026-11-16 15:55:00,1010,Cash & Bank,0.0,2480.72,INV-16743,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0202,2026-10-14 17:13:00,5300,Consulting & Legal Fees,5952.19,0.0,INV-30280,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0202,2026-10-14 17:13:00,2010,Accounts Payable,0.0,5952.19,INV-30280,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0203,2026-11-16 17:23:00,1100,Accounts Receivable,15712.77,0.0,INV-25058,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0203,2026-11-16 17:23:00,4000,Operating Revenue,0.0,15712.77,INV-25058,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0204,2026-11-24 17:49:00,5300,Consulting & Legal Fees,4377.4,0.0,INV-91490,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0204,2026-11-24 17:49:00,2010,Accounts Payable,0.0,4377.4,INV-91490,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0205,2026-12-28 13:01:00,5300,Consulting & Legal Fees,17205.79,0.0,INV-33647,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0205,2026-12-28 13:01:00,2010,Accounts Payable,0.0,17205.79,INV-33647,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0206,2026-11-13 14:00:00,5400,Payroll & Benefits,14163.97,0.0,INV-33777,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0206,2026-11-13 14:00:00,1010,Cash & Bank,0.0,14163.97,INV-33777,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0207,2026-10-09 11:47:00,5300,Consulting & Legal Fees,12246.54,0.0,INV-92991,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0207,2026-10-09 11:47:00,2010,Accounts Payable,0.0,12246.54,INV-92991,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0208,2026-10-28 15:26:00,1010,Cash & Bank,13866.54,0.0,INV-69460,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0208,2026-10-28 15:26:00,4000,Operating Revenue,0.0,13866.54,INV-69460,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0209,2026-11-11 10:56:00,1100,Accounts Receivable,7003.47,0.0,INV-16895,B2B Invoice Issued - Debit,AP_CLERK_01
+JV-2026-0209,2026-11-11 10:56:00,4000,Operating Revenue,0.0,7003.47,INV-16895,B2B Invoice Issued - Credit,AP_CLERK_01
+JV-2026-0210,2026-10-07 10:17:00,1100,Accounts Receivable,14018.45,0.0,INV-68079,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0210,2026-10-07 10:17:00,4000,Operating Revenue,0.0,14018.45,INV-68079,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0211,2026-11-23 13:13:00,5200,Office & Administrative Expense,11329.14,0.0,INV-77154,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0211,2026-11-23 13:13:00,1010,Cash & Bank,0.0,11329.14,INV-77154,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0212,2026-11-06 16:33:00,5100,Cloud & Software Subscriptions,8095.92,0.0,INV-97442,Monthly Infrastructure Billing - Debit,AR_CLERK_02
+JV-2026-0212,2026-11-06 16:33:00,2010,Accounts Payable,0.0,8095.92,INV-97442,Monthly Infrastructure Billing - Credit,AR_CLERK_02
+JV-2026-0213,2026-12-16 09:00:00,1010,Cash & Bank,4274.46,0.0,INV-36794,Client Retainer Receipt - Debit,AR_CLERK_02
+JV-2026-0213,2026-12-16 09:00:00,4000,Operating Revenue,0.0,4274.46,INV-36794,Client Retainer Receipt - Credit,AR_CLERK_02
+JV-2026-0214,2026-11-02 13:20:00,1100,Accounts Receivable,14254.13,0.0,INV-25726,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0214,2026-11-02 13:20:00,4000,Operating Revenue,0.0,14254.13,INV-25726,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0215,2026-10-23 11:24:00,5200,Office & Administrative Expense,13883.01,0.0,INV-79806,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0215,2026-10-23 11:24:00,1010,Cash & Bank,0.0,13883.01,INV-79806,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0216,2026-12-25 14:04:00,5300,Consulting & Legal Fees,10446.71,0.0,INV-62044,External Advisory Invoice - Debit,SYS_AUTO
+JV-2026-0216,2026-12-25 14:04:00,2010,Accounts Payable,0.0,10446.71,INV-62044,External Advisory Invoice - Credit,SYS_AUTO
+JV-2026-0217,2026-10-12 14:36:00,5200,Office & Administrative Expense,592.03,0.0,INV-66267,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0217,2026-10-12 14:36:00,1010,Cash & Bank,0.0,592.03,INV-66267,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0218,2026-11-09 10:25:00,5400,Payroll & Benefits,11932.59,0.0,INV-12733,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0218,2026-11-09 10:25:00,1010,Cash & Bank,0.0,11932.59,INV-12733,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0219,2026-12-21 16:53:00,1100,Accounts Receivable,14874.13,0.0,INV-57428,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0219,2026-12-21 16:53:00,4000,Operating Revenue,0.0,14874.13,INV-57428,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0220,2026-11-02 15:37:00,5200,Office & Administrative Expense,15661.84,0.0,INV-62487,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0220,2026-11-02 15:37:00,1010,Cash & Bank,0.0,15661.84,INV-62487,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0221,2026-11-13 12:21:00,5200,Office & Administrative Expense,16137.07,0.0,INV-32037,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0221,2026-11-13 12:21:00,1010,Cash & Bank,0.0,16137.07,INV-32037,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0222,2026-12-07 17:12:00,5300,Consulting & Legal Fees,11806.35,0.0,INV-55793,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0222,2026-12-07 17:12:00,2010,Accounts Payable,0.0,11806.35,INV-55793,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0223,2026-12-22 11:15:00,5400,Payroll & Benefits,17737.58,0.0,INV-23474,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0223,2026-12-22 11:15:00,1010,Cash & Bank,0.0,17737.58,INV-23474,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0224,2026-12-17 11:48:00,5100,Cloud & Software Subscriptions,3850.21,0.0,INV-95918,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0224,2026-12-17 11:48:00,2010,Accounts Payable,0.0,3850.21,INV-95918,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0225,2026-12-21 16:29:00,1100,Accounts Receivable,17611.08,0.0,INV-83889,B2B Invoice Issued - Debit,CONTROLLER_01
+JV-2026-0225,2026-12-21 16:29:00,4000,Operating Revenue,0.0,17611.08,INV-83889,B2B Invoice Issued - Credit,CONTROLLER_01
+JV-2026-0226,2026-12-14 14:55:00,5400,Payroll & Benefits,17115.82,0.0,INV-92210,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0226,2026-12-14 14:55:00,1010,Cash & Bank,0.0,17115.82,INV-92210,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0227,2026-11-30 16:40:00,1100,Accounts Receivable,8275.67,0.0,INV-49691,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0227,2026-11-30 16:40:00,4000,Operating Revenue,0.0,8275.67,INV-49691,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0228,2026-12-04 10:19:00,5300,Consulting & Legal Fees,1275.14,0.0,INV-70521,External Advisory Invoice - Debit,CONTROLLER_01
+JV-2026-0228,2026-12-04 10:19:00,2010,Accounts Payable,0.0,1275.14,INV-70521,External Advisory Invoice - Credit,CONTROLLER_01
+JV-2026-0229,2026-11-06 10:41:00,1010,Cash & Bank,1288.24,0.0,INV-21835,Client Retainer Receipt - Debit,CONTROLLER_01
+JV-2026-0229,2026-11-06 10:41:00,4000,Operating Revenue,0.0,1288.24,INV-21835,Client Retainer Receipt - Credit,CONTROLLER_01
+JV-2026-0230,2026-10-06 16:58:00,5200,Office & Administrative Expense,10841.01,0.0,INV-84928,Office Supplies & Utilities - Debit,AP_CLERK_01
+JV-2026-0230,2026-10-06 16:58:00,1010,Cash & Bank,0.0,10841.01,INV-84928,Office Supplies & Utilities - Credit,AP_CLERK_01
+JV-2026-0231,2026-12-04 11:03:00,5100,Cloud & Software Subscriptions,11291.36,0.0,INV-69050,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0231,2026-12-04 11:03:00,2010,Accounts Payable,0.0,11291.36,INV-69050,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0232,2026-10-12 17:41:00,5100,Cloud & Software Subscriptions,18178.54,0.0,INV-32617,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0232,2026-10-12 17:41:00,2010,Accounts Payable,0.0,18178.54,INV-32617,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0233,2026-11-26 17:33:00,1100,Accounts Receivable,13164.1,0.0,INV-89928,B2B Invoice Issued - Debit,AP_CLERK_01
+JV-2026-0233,2026-11-26 17:33:00,4000,Operating Revenue,0.0,13164.1,INV-89928,B2B Invoice Issued - Credit,AP_CLERK_01
+JV-2026-0234,2026-11-06 15:26:00,5100,Cloud & Software Subscriptions,7054.55,0.0,INV-54350,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0234,2026-11-06 15:26:00,2010,Accounts Payable,0.0,7054.55,INV-54350,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0235,2026-10-09 14:06:00,5400,Payroll & Benefits,12063.32,0.0,INV-83133,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0235,2026-10-09 14:06:00,1010,Cash & Bank,0.0,12063.32,INV-83133,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0236,2026-12-24 11:21:00,5100,Cloud & Software Subscriptions,4848.92,0.0,INV-20682,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0236,2026-12-24 11:21:00,2010,Accounts Payable,0.0,4848.92,INV-20682,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0237,2026-12-23 15:08:00,5100,Cloud & Software Subscriptions,5911.73,0.0,INV-87993,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0237,2026-12-23 15:08:00,2010,Accounts Payable,0.0,5911.73,INV-87993,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0238,2026-12-22 14:52:00,5100,Cloud & Software Subscriptions,10450.33,0.0,INV-26750,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0238,2026-12-22 14:52:00,2010,Accounts Payable,0.0,10450.33,INV-26750,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0239,2026-12-07 14:01:00,5400,Payroll & Benefits,12485.82,0.0,INV-57526,Bi-Weekly Payroll Disbursement - Debit,AR_CLERK_02
+JV-2026-0239,2026-12-07 14:01:00,1010,Cash & Bank,0.0,12485.82,INV-57526,Bi-Weekly Payroll Disbursement - Credit,AR_CLERK_02
+JV-2026-0240,2026-11-13 16:12:00,1100,Accounts Receivable,17608.84,0.0,INV-39693,B2B Invoice Issued - Debit,AP_CLERK_01
+JV-2026-0240,2026-11-13 16:12:00,4000,Operating Revenue,0.0,17608.84,INV-39693,B2B Invoice Issued - Credit,AP_CLERK_01
+JV-2026-0241,2026-10-13 17:49:00,1100,Accounts Receivable,1658.26,0.0,INV-80748,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0241,2026-10-13 17:49:00,4000,Operating Revenue,0.0,1658.26,INV-80748,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0242,2026-12-21 11:38:00,5400,Payroll & Benefits,6395.95,0.0,INV-59377,Bi-Weekly Payroll Disbursement - Debit,AP_CLERK_01
+JV-2026-0242,2026-12-21 11:38:00,1010,Cash & Bank,0.0,6395.95,INV-59377,Bi-Weekly Payroll Disbursement - Credit,AP_CLERK_01
+JV-2026-0243,2026-12-28 11:46:00,1100,Accounts Receivable,3550.44,0.0,INV-67366,B2B Invoice Issued - Debit,SYS_AUTO
+JV-2026-0243,2026-12-28 11:46:00,4000,Operating Revenue,0.0,3550.44,INV-67366,B2B Invoice Issued - Credit,SYS_AUTO
+JV-2026-0244,2026-11-02 16:39:00,5200,Office & Administrative Expense,6898.46,0.0,INV-47346,Office Supplies & Utilities - Debit,CONTROLLER_01
+JV-2026-0244,2026-11-02 16:39:00,1010,Cash & Bank,0.0,6898.46,INV-47346,Office Supplies & Utilities - Credit,CONTROLLER_01
+JV-2026-0245,2026-11-09 16:57:00,1100,Accounts Receivable,9995.7,0.0,INV-35430,B2B Invoice Issued - Debit,AR_CLERK_02
+JV-2026-0245,2026-11-09 16:57:00,4000,Operating Revenue,0.0,9995.7,INV-35430,B2B Invoice Issued - Credit,AR_CLERK_02
+JV-2026-0246,2026-11-26 16:49:00,5400,Payroll & Benefits,17535.13,0.0,INV-46932,Bi-Weekly Payroll Disbursement - Debit,CONTROLLER_01
+JV-2026-0246,2026-11-26 16:49:00,1010,Cash & Bank,0.0,17535.13,INV-46932,Bi-Weekly Payroll Disbursement - Credit,CONTROLLER_01
+JV-2026-0247,2026-10-21 12:51:00,5300,Consulting & Legal Fees,9876.14,0.0,INV-89254,External Advisory Invoice - Debit,AP_CLERK_01
+JV-2026-0247,2026-10-21 12:51:00,2010,Accounts Payable,0.0,9876.14,INV-89254,External Advisory Invoice - Credit,AP_CLERK_01
+JV-2026-0248,2026-12-01 14:35:00,5100,Cloud & Software Subscriptions,1202.28,0.0,INV-23446,Monthly Infrastructure Billing - Debit,SYS_AUTO
+JV-2026-0248,2026-12-01 14:35:00,2010,Accounts Payable,0.0,1202.28,INV-23446,Monthly Infrastructure Billing - Credit,SYS_AUTO
+JV-2026-0249,2026-10-21 13:28:00,5100,Cloud & Software Subscriptions,1780.72,0.0,INV-77286,Monthly Infrastructure Billing - Debit,AP_CLERK_01
+JV-2026-0249,2026-10-21 13:28:00,2010,Accounts Payable,0.0,1780.72,INV-77286,Monthly Infrastructure Billing - Credit,AP_CLERK_01
+JV-2026-0250,2026-10-29 16:56:00,5200,Office & Administrative Expense,1923.77,0.0,INV-55820,Office Supplies & Utilities - Debit,SYS_AUTO
+JV-2026-0250,2026-10-29 16:56:00,1010,Cash & Bank,0.0,1923.77,INV-55820,Office Supplies & Utilities - Credit,SYS_AUTO
+JV-2026-0251,2026-11-18 16:42:00,5300,Consulting & Legal Fees,8885.65,0.0,INV-77561,External Advisory Invoice - Debit,AR_CLERK_02
+JV-2026-0251,2026-11-18 16:42:00,2010,Accounts Payable,0.0,8885.65,INV-77561,External Advisory Invoice - Credit,AR_CLERK_02
+JV-2026-0252,2026-12-06 02:15:00,5300,Consulting & Legal Fees,14900.0,0.0,INV-99812,Urgent Year-End Advisory Adjustment - Debit,MANUAL_OVERRIDE
+JV-2026-0252,2026-12-06 02:15:00,1010,Cash & Bank,0.0,14900.0,INV-99812,Urgent Year-End Advisory Adjustment - Credit,MANUAL_OVERRIDE

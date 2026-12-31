@@ -1,0 +1,6 @@
+voucher_id,rule_violated,severity,details
+JV-2026-0042,DOUBLE_ENTRY_IMBALANCE,HIGH,"Debit ($17,928.95) != Credit ($18,378.95); Variance: $-450.00"
+JV-2026-0118,DOUBLE_ENTRY_IMBALANCE,HIGH,"Debit ($15,253.61) != Credit ($15,128.11); Variance: $125.50"
+"JV-2026-0075,JV-2026-0251",DUPLICATE_INVOICE_POSTING,HIGH,"Invoice INV-77561 for $8,885.65 posted multiple times across vouchers (JV-2026-0075,JV-2026-0251)"
+JV-2026-0190,MISSING_ACCOUNT_CODE,MEDIUM,One or more journal lines contain a null/unmapped GL account code
+JV-2026-0252,OFF_HOURS_OR_WEEKEND_POSTING,MEDIUM,Posted on Sunday 2026-12-06 at 02:15 by MANUAL_OVERRIDE
